@@ -1,0 +1,51 @@
+respondent_id,age_group,feedback,pred_theme,pred_sentiment
+101,18-24,Not bad at all. Actually pretty impressed with the speed.,delivery,positive
+102,25-34,Great another crash. Just what I needed today.,app,negative
+103,35-44,Support was ok but they took forever to reply,support,negative
+104,45-54,The courier left my parcel outside and it got wet,delivery,negative
+105,18-24,Cheap and cheerful. Cant complain.,pricing,positive
+106,25-34,Not worth the money honestly,pricing,negative
+107,25-34,Delivery was super fast and the agent who called me was so polite,delivery,positive
+108,35-44,App wont open after the update,app,negative
+109,45-54,It is fine I guess,other,neutral
+110,18-24,Love how easy the checkout is now,app,positive
+111,25-34,Waited 3 weeks for my order. Unacceptable.,delivery,negative
+112,35-44,Customer care hung up on me twice,support,negative
+113,18-24,Best price I have seen anywhere,pricing,positive
+114,45-54,Product is good but the app is clunky,app,negative
+115,25-34,Refund came through quickly. Thanks!,support,positive
+116,35-44,Totally overpriced. I expected much more for this cost,pricing,negative
+117,18-24,The delivry guy was rude and the box was crushed,delivery,negative
+118,25-34,Super! Works perfectly,app,positive
+119,45-54,Login keeps failing and nobody helps me,app,negative
+120,35-44,Pretty happy with the support chat. Solved in 5 minutes,support,positive
+121,18-24,Okay price but nothing amazing,pricing,neutral
+122,25-34,I will never order again,other,negative
+123,35-44,Fantastic app. Fast and clean,app,positive
+124,45-54,Delivery was on time but the item was slightly scratched,delivery,negative
+125,18-24,Customer service is a joke,support,negative
+126,25-34,Fair price for the quality,pricing,positive
+127,35-44,Not happy. App is slow and laggy,app,negative
+128,45-54,Wow what a lovely surprise. Arrived a day early,delivery,positive
+129,18-24,Meh,other,neutral
+130,25-34,Oh brilliant. They charged me twice. Thanks a lot.,pricing,negative
+131,35-44,Helpful team and quick answers,support,positive
+132,45-54,Too many ads in the app,app,negative
+133,18-24,Cheaper than the shop near me,pricing,positive
+134,25-34,Package arrived fine. Service was average,delivery,neutral
+135,35-44,Support never called back as promised,support,negative
+136,45-54,Nice interface. Could use dark mode,app,positive
+137,18-24,Not as described. Very disappointed,other,negative
+138,25-34,Zero complaints. Everything was smooth,other,positive
+139,35-44,Prices went up again but the service is still decent,pricing,negative
+140,45-54,The tracking page never updates. Where is my parcel?,delivery,negative
+141,18-24,Good deal with the coupon,pricing,positive
+142,25-34,I cannot find the return option in the app,app,negative
+143,35-44,Agent went above and beyond to fix my problem,support,positive
+144,45-54,It works. Not great not terrible,other,neutral
+145,18-24,Delivered to the wrong address and nobody cares,delivery,negative
+146,25-34,The new update made the app much faster,app,positive
+147,35-44,Support replies are slow but polite,support,negative
+148,45-54,Great value. Would buy again,pricing,positive
+149,18-24,Fine for the price,pricing,neutral
+150,25-34,Terrible. Just terrible.,other,negative
